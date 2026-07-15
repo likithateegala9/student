@@ -1,0 +1,56 @@
+<div class=""container">
+<h1>Event Registration Form</h1>
+<form name="Registration"class="registration-form"onsubmit="return formValidation()">
+<table>
+    <tr>
+<td><label for="name">Name:</label></td>
+<td><input type= "text" name ="name"id="name"placeholder="yourname">
+</td>
+</tr>
+<td><label for="email">email:</label>
+<td><input type="email" name="email" id="email" placeholder="youremail"></td>
+</tr>
+<tr>
+    <td><label for="password">password:</label></td>
+<td><input type="password"id="password"></td>
+</tr>
+<tr>
+    
+    <td><label for="phone number">phoneNumber:</label></td>
+<td><input type="number"name="phoneNumber"id="phoneNumber"></td>
+</tr>
+<tr>
+    <td><label for="gender">Gender:</label></td>
+    <td>Male:<input type="radio"name="gender"value="male">
+    Female:<input type="radio"name="gender"value="female">
+    other:<input type="radio"name="gender"value="other"> </td>
+    </tr>
+    <tr>
+        <td><label for="language">language</label></td>
+        <td>
+            <select name="language"id="language">
+                <option value="">select language</option>
+                <option value="english">English</option>
+                <option value="spanish">spanish</option>
+                <option value="arabic">arabic</option>
+                <option value="hindi">hindi</option>
+                <option value="russian">russian</option>
+            </select>
+        </td>
+    </tr>
+    <tr>
+        <td><label for=""zipcode">zipcode:</label>
+        </td>
+        <td><input type="number"name="zipcode"id="zipcode"></td>
+        </tr>
+    <tr>
+    <td><label for="about">About:</label></td>
+    <td><textarea name="about"id="about"placeholder="WriteAboutYourself...">
+</textarea></td>
+</tr>
+<tr>
+    <td col span="2"><input type="submit"class="submit"value="Register"/></td>
+
+</tr></table>
+</form>
+</div>
